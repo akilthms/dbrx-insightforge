@@ -1,0 +1,13 @@
+# databricks.yml (Partial Example)
+bundle:
+  name: insightsforge-bundle
+
+# Define the package to be built as an artifact (Python wheel)
+
+sync:
+  include:
+    - "insightsforge/"
+
+
+targets:
+  dev:
