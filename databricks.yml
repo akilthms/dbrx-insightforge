@@ -2,7 +2,8 @@
 bundle:
   name: insightsforge-bundle
 
-# Define the package to be built as an artifact (Python wheel)
+resources:
+
 
 sync:
   include:
@@ -11,3 +12,12 @@ sync:
 
 targets:
   dev:
+    mode: development
+    default: true
+    workspace:
+      host: https://adb-2545127496084831.11.azuredatabricks.net
+    run_as:
+      user_name: akil_thomas2@cotyinc.com
+    git:
+      branch: dev
+
